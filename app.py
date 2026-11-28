@@ -5,8 +5,7 @@ from flask import Flask
 render_template, request, redirect,
 url_for
 from flask_sqlalchemy import SQLAlchemy
-from werkzeug.utils import
-secure_filename
+from werkzeug.utils import secure_filename
 
 app = Flask(__name__)
 
