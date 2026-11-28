@@ -10,7 +10,7 @@ from werkzeug.utils import secure_filename
 app = Flask(__name__)
 
 #Configuracion de la carpeta de archivos 
-UPLOADS_FOLDER =
+UPLOADS_FOLDER = 'static/uploads' app.config['UPLOAD_FOLDER'] = UPLOADS_FOLDER
 os.path.join(app.root_path, 'uploads')
 os.makedirs(UPLOAD_FOLDER,
 exist_ok=True)
