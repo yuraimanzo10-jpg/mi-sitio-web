@@ -1,6 +1,6 @@
 from flask import Flask, render_template, request
 
-app = Flask(_name_)
+app = Flask(__name__)
 
 @app.route('/', methods=['GET', 'POST'])
 def index():
@@ -10,5 +10,5 @@ def index():
         return f"<h1>Gracias {nombre}!</h1><p>Recibimos tu correo: {correo}</p><a href='/'>Volver</a>"
     return render_template('index.html')
 
-if _name_ == '_main_':
+if __name__ == '__main__':
     app.run(host='0.0.0.0', port=10000)
